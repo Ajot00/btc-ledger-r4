@@ -80,11 +80,15 @@ stop, or parameter change. main.py was written in-session from the R3 code
   exact-replica sim independently reproduces the same numbers; the
   authoritative check is the server regrade after submit (status check).
 
-## GitHub — PENDING
+## GitHub — DONE 7 Dec 2026 ~19:55 WIB
 
-Repo `Ajot00/btc-ledger-r4` (public, main). Server HEAD commit + server tree
-SHA verification via API (Contents API + api_push.py --base <server-sha>).
-About: homepage = bounty page, topics `["makefun"]`.
+Repo `Ajot00/btc-ledger-r4` (public, main). Server HEAD commit
+`cdea525e34a50876b14c583fcda318ff1e4cc99c` (local commit 34dc2c1...; server
+SHA differs because its parent is the seed commit — expected). Server tree
+SHA `a03d42ab6e3441e506dbc0cf9eda8925595ffa7c` MATCHES local tree exactly
+(verified via API). About: homepage set to the bounty page, topics
+`["makefun"]`. Quota re-verified live before submit prep: can_submit true,
+day left 4/5, hard left 37/40 (19:47 WIB).
 
 ## Submit handoff (PARENT runs this, after this session ends)
 
