@@ -83,12 +83,13 @@ stop, or parameter change. main.py was written in-session from the R3 code
 ## GitHub — DONE 7 Dec 2026 ~19:55 WIB
 
 Repo `Ajot00/btc-ledger-r4` (public, main). Server HEAD commit
-`cdea525e34a50876b14c583fcda318ff1e4cc99c` (local commit 34dc2c1...; server
+`ce7a78ba015eb128ba683fc4932075f7769cd177` (local commit 7b33e28...; server
 SHA differs because its parent is the seed commit — expected). Server tree
-SHA `a03d42ab6e3441e506dbc0cf9eda8925595ffa7c` MATCHES local tree exactly
+SHA `6bd6e8a1e31c515d365d2b9d426e330f1e62d636` MATCHES local tree exactly
 (verified via API). About: homepage set to the bounty page, topics
 `["makefun"]`. Quota re-verified live before submit prep: can_submit true,
-day left 4/5, hard left 37/40 (19:47 WIB).
+day left 4/5, hard left 37/40 (19:47 WIB). SUBMIT THIS SERVER SHA, not the
+local one.
 
 ## Submit handoff (PARENT runs this, after this session ends)
 
