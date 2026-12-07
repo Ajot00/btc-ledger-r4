@@ -66,9 +66,19 @@ stop, or parameter change. main.py was written in-session from the R3 code
 | Synthetic late-rally B (insurance RAY via drift, rally @270) | liquidates RAY 100% @271, rally buys @272, 6/6 filled, 0 rejected |
 | Synthetic late-rally C (staggered: RAY @270, ETH @272) | liquidates ETH 100% @273, rally buys @274, 6/6 filled, 0 rejected |
 
-## Grade-local verification (kit process driver) — PENDING (fill in after run)
+## Grade-local verification (kit process driver) — DONE 7 Dec 2026 ~19:55 WIB
 
 `node cli/makefun.mjs grade-local --kit . --bot ~/workspace/makefun/btc-ledger-r4 --driver process`
+- **score 1.061267780349, final 1.072830302393 BTC, worst DD 10,777 ppm (1.08%),
+  4 trades (ETH 2, RAY 2), 0 of 864 decisions rejected, fees 6,228,175,436 pBTC**
+- L1 regrade reproduced byte for byte. Bar met. **Ties R3 exactly** (same
+  score, final, DD, trades, fees to the unit). Gate: PASS.
+- Environment note: this VM has no Python 3.13 and no Docker, so the
+  process driver was run with a `python3.13` symlink to the system Python
+  3.12.3 (ephemeral shim in /tmp, PATH-prepended for that one command).
+  main.py is stdlib-only with no 3.13-specific syntax, and the offline
+  exact-replica sim independently reproduces the same numbers; the
+  authoritative check is the server regrade after submit (status check).
 
 ## GitHub — PENDING
 
